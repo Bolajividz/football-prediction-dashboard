@@ -1,0 +1,10 @@
+npx create-next-app@latest football-dashboard
+cd football-dashboard
+npm install tailwindcss postcss autoprefixer @shadcn/ui lucide-react
+npx tailwindcss init -p
+npx shadcn-ui init
+git init
+git remote add origin https://github.com/Beejay/football-predictions-dashboard.git
+git add .
+git commit -m "Initial commit: Football Predictions Dashboard"
+git push -u origin main
